@@ -1,5 +1,5 @@
 ﻿namespace RocketSeat;
-class RocketSeatExercicios
+class Exercicios
 {
     static void Main()
     {
